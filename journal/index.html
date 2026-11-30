@@ -14,9 +14,9 @@
   header { border-bottom:1px solid #2a2a32; padding-bottom:2rem; margin-bottom:2.5rem; }
   .wordmark { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:clamp(1.8rem,5vw,2.6rem); font-weight:700; letter-spacing:0.32em; text-indent:0.32em; margin-bottom:0.3rem; }
   .tagline { color:var(--accent); font-size:1rem; font-style:italic; }
-  nav { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin-top:1.5rem; }
-  nav a { color:var(--dim); text-decoration:none; margin-right:1.6rem; }
-  nav a:hover, nav a[aria-current] { color:var(--text); }
+  .sitenav { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin-top:1.5rem; }
+  .sitenav a { color:var(--dim); text-decoration:none; margin-right:1.6rem; }
+  .sitenav a:hover, .sitenav a[aria-current] { color:var(--text); }
   h2.section { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--dim); margin:2.5rem 0 0.75rem; }
   main p { font-size:1.06rem; margin-bottom:1rem; }
   .muted { color:var(--dim); font-size:0.95rem; }
@@ -41,7 +41,7 @@
     <div class="wordmark">KORTANA</div>
     <div class="tagline" data-en="The journal. One post every Sunday, unedited."
          data-fr="Le journal. Un billet chaque dimanche, sans retouche.">The journal. One post every Sunday, unedited.</div>
-    <nav>
+    <nav class="sitenav">
       <a href="/" data-en="Home" data-fr="Accueil">Home</a>
       <a href="/journal/" aria-current="page" data-en="Journal" data-fr="Journal">Journal</a>
       <a href="/track-record/" data-en="Track record" data-fr="Historique">Track record</a>
@@ -55,17 +55,21 @@
 
     <h2 class="section" data-en="Posts" data-fr="Billets">Posts</h2>
     <ol class="posts">
-      <!-- TEMPLATE for each new entry (copy, fill, uncomment when the post goes live):
+      <!-- WEEKLY ROUTINE: add the new post at the TOP of this list, newest first. Copy this block, fill date/title/url:
       <li>
-        <div class="postmeta">2026-11-29</div>
-        <a href="/journal/2026-11-29-the-lab-opens.html">The Lab Opens: Why I Am Paper Trading a 40 Year Old System</a>
+        <div class="postmeta">YYYY-MM-DD</div>
+        <a href="/journal/YYYY-MM-DD-post-slug.html">Post title</a>
       </li>
       -->
       <li>
-        <div class="postmeta">2026-11-27</div>
-        <span class="muted" data-en="Site opened. First two posts publish Sunday, November 29: the lab opens, and the story of a bug that bought the same trade 11 times."
-              data-fr="Site ouvert. Les deux premiers billets paraîtront dimanche 29 novembre : l'ouverture du labo, et l'histoire d'un bogue qui a acheté 11 fois le même trade.">
-          Site opened. First two posts publish Sunday, November 29: the lab opens, and the story of a bug that bought the same trade 11 times.</span>
+        <div class="postmeta" data-en="2026-11-29" data-fr="29 nov. 2026">2026-11-29</div>
+        <a href="/journal/2026-11-29-eleven-buys.html" data-en="Eleven buys on one signal: anatomy of a bug"
+           data-fr="Onze achats sur un seul signal : anatomie d'un bogue">Eleven buys on one signal: anatomy of a bug</a>
+      </li>
+      <li>
+        <div class="postmeta" data-en="2026-11-29" data-fr="29 nov. 2026">2026-11-29</div>
+        <a href="/journal/2026-11-29-the-lab-opens.html" data-en="The lab opens: why I am paper trading a 40 year old system"
+           data-fr="Le labo ouvre : pourquoi je fais du papier sur un système de 40 ans">The lab opens: why I am paper trading a 40 year old system</a>
       </li>
     </ol>
   </main>
