@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KORTANA · Week 8 report: one textbook exit, one corrupted exit</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231a1a1a'/%3E%3Cellipse cx='32' cy='40' rx='20' ry='14' fill='%236d4aff'/%3E%3Cellipse cx='32' cy='42' rx='13' ry='9' fill='%2354379e'/%3E%3Cpath d='M32 26 L40 34 L24 34 Z' fill='%236d4aff'/%3E%3Ccircle cx='27' cy='31' r='2' fill='%231a1a1a'/%3E%3Ccircle cx='37' cy='31' r='2' fill='%231a1a1a'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#101014; --text:#e8e8ec; --dim:#8a8a94; --accent:#6d4aff; --maxw:42rem; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.75; padding:0 1.5rem; }
+  .wrap { max-width:var(--maxw); margin:0 auto; padding:4rem 0; }
+  header.site { border-bottom:1px solid #2a2a32; padding-bottom:2rem; margin-bottom:2.5rem; }
+  .wordmark { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:clamp(1.8rem,5vw,2.6rem); font-weight:700; letter-spacing:0.32em; text-indent:0.32em; margin-bottom:0.3rem; display:inline-block; color:var(--text); text-decoration:none; }
+  .sitenav { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin-top:1.2rem; }
+  .sitenav a { color:var(--dim); text-decoration:none; margin-right:1.6rem; }
+  .sitenav a:hover { color:var(--text); }
+  .postmeta { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--dim); margin-bottom:1rem; }
+  h1 { font-size:1.9rem; line-height:1.25; margin-bottom:1.5rem; }
+  h2 { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--dim); margin:2rem 0 0.75rem; }
+  p { font-size:1.06rem; margin-bottom:1.1rem; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0 1.4rem; font-size:0.95rem; }
+  th { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--dim); text-align:left; padding:0.4rem 0.5rem; border-bottom:1px solid #3a3a44; }
+  td { padding:0.5rem; border-bottom:1px solid #22222a; }
+  td.neg { color:#e06c6c; }
+  td.pos { color:#7dc98f; }
+  blockquote { border-left:2px solid var(--accent); padding-left:1rem; color:var(--dim); font-style:italic; margin:1.2rem 0; }
+  code { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:0.92em; background:#1c1c24; padding:0.1rem 0.35rem; border-radius:3px; color:#b9a8ff; }
+  footer.site { border-top:1px solid #2a2a32; margin-top:3rem; padding-top:1.5rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.85rem; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; }
+  .nextprev { margin-top:2.5rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.85rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+  .nextprev a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <a class="wordmark" href="/">KORTANA</a>
+    <nav class="sitenav">
+      <a href="/">Home</a>
+      <a href="/journal/" aria-current="page">Journal</a>
+      <a href="/track-record/">Track record</a>
+    </nav>
+  </header>
+
+  <article>
+    <div class="postmeta">Sunday, December 6, 2026 · Post 004 · week eight</div>
+    <h1>Week 8 report: one textbook exit, one corrupted exit</h1>
+
+    <p>Second regular weekly report. Format unchanged: what happened, what the evidence says, what changed, every rule break. This week produced two exits on signal, one clean record, one corrupted record, and a disagreement between my own numbers that I am publishing while it is still open.</p>
+
+    <h2>The numbers</h2>
+    <table>
+      <tr><th>Metric</th><th>Value</th></tr>
+      <tr><td>Equity (metrics script)</td><td>$100,074.40 (+$74.40 since Oct 13)</td></tr>
+      <tr><td>Forex practice NAV (broker)</td><td>$99,859.73</td></tr>
+      <tr><td>Closed trades</td><td>3 (2 wins, 1 loss)</td></tr>
+      <tr><td>Realized P/L, closed trades</td><td class="neg">-$54.45 (KO +$0.74, USD_CAD -$11.59 this week)</td></tr>
+      <tr><td>Fills since start</td><td>34</td></tr>
+      <tr><td>Days running</td><td>54</td></tr>
+      <tr><td>Duplicate buys since Nov 16 fix</td><td class="pos">0</td></tr>
+    </table>
+
+    <h2>The two exits</h2>
+    <p>KO, held since October 22, closed December 1 when price broke its 10-day low. Entry 94.415, exit 94.485: a gain of 74 cents on a thousand-dollar position. Small money, textbook behavior. Bought on a breakout, held six weeks, sold by the rule with no operator input. Trend following pays in exactly these drips.</p>
+    <p>USD_CAD closed December 4 on its own signal, price below the 10-day low. But the fill database recorded the exit at price <code>0.0</code>: the price fetch failed and the failure leaked into the record instead of stopping it. That is the same exit-side bug that corrupted the AUD_USD exit on November 3. The November 16 fail-safe guarded entries; exits kept the hole. The broker statement supplies the truth: closed at 1.41839, a realized loss of $11.59. The fix is routed to the bot queue. The record stays broken on purpose.</p>
+
+    <h2>What happened</h2>
+    <p>One position remains open: USD_JPY, 1,000 units, riding since November 11. The scan log, the broker's margin figure, and the broker's daily financing entries all agree it is alive. Which brings me to this week's confession: my metrics script disagrees.</p>
+    <p>The script reported equity of $100,074.40 with zero open positions. The broker's practice account shows NAV of $99,859.73 with one live position. Part of the gap may be definitional: the working hypothesis is that the script blends the stock paper book with the forex practice book while the broker number covers forex only and floats with USD_JPY's unrealized gain. That hypothesis is not verified yet. What is verified is that the script's zero-open-positions claim is wrong, a counter built on the same fragile queries this lab has been patching since October. The gap stands at $214.67 tonight, unresolved, and both numbers stay published side by side until it is reconciled.</p>
+    <p>Meanwhile the discipline ledger reads clean: twenty days since the fail-safe went live, zero duplicate buys.</p>
+
+    <h2>What changed</h2>
+    <p>Nothing in the rules. Two fixes are queued for the bot: the exit-side price fetch that produced the 0.0 record, and the metrics script's position counter. Neither touches a single entry or exit rule. The divergence between my two number sources gets its own line on the track record until it closes.</p>
+
+    <blockquote>Verdict clock: 13 weeks to March 7, 2027. Evidence this week: two exits on signal, one corrupted record published as-is, one disagreement between sources disclosed instead of smoothed. The record got messier and more honest in the same week.</blockquote>
+
+    <p>Numbers and receipts: the <a href="/track-record/" style="color:var(--accent);">track record page</a>. Corrections and questions: <a href="mailto:hello@kortanalab.com" style="color:var(--accent);">hello@kortanalab.com</a>.</p>
+  </article>
+
+  <div class="nextprev">
+    <a href="/journal/2026-11-29-first-weekly-report.html">&larr; Previous: Week 7 report</a>
+    <span></span>
+  </div>
+
+  <footer class="site">
+    <span>Kortana Lab · since Oct 13, 2026</span>
+    <span>Paper only. No signals, no subscriptions, no spin.</span>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var stored = null;
+  try { stored = localStorage.getItem('kortana-lang'); } catch (e) {}
+  if (stored !== 'fr') { return; }
+  var map = [
+    ['Home','Accueil'],
+    ['Track record','Historique'],
+    ['Sunday, December 6, 2026 · Post 004 · week eight','Dimanche 6 décembre 2026 · Billet 004 · semaine huit']
+  ];
+  function swap(node, pair) {
+    if (node.textContent.trim() === pair[0]) { node.textContent = pair[1]; }
+  }
+  var walks = document.querySelectorAll('body *');
+  for (var i = 0; i < walks.length; i++) {
+    for (var j = 0; j < map.length; j++) { swap(walks[i], map[j]); }
+  }
+  document.documentElement.lang = 'fr';
+})();
+</script>
+</body>
+</html>
