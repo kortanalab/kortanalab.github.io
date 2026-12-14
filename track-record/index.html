@@ -62,17 +62,17 @@
     <h2 class="section" data-en="Running counters" data-fr="Compteurs">Running counters</h2>
     <!-- WEEKLY: update these values every Sunday from weekly_metrics.py via the venv. Never estimate. -->
     <div class="counters">
-      <div class="counter"><div class="label" data-en="Closed trades" data-fr="Trades clôturés">Closed trades</div><div class="value">3</div></div>
-      <div class="counter"><div class="label" data-en="Wins · losses" data-fr="Gains · pertes">Wins · losses</div><div class="value">2 · 1</div></div>
-      <div class="counter"><div class="label" data-en="Net realized P/L" data-fr="P/L réalisé net">Net realized P/L</div><div class="value">-$54.45</div></div>
-      <div class="counter"><div class="label" data-en="Equity (metrics)" data-fr="Capitaux propres (script)">Equity (metrics)</div><div class="value">$100,074.40</div></div>
-      <div class="counter"><div class="label" data-en="Forex NAV (broker)" data-fr="Capitaux devises (courtier)">Forex NAV (broker)</div><div class="value">$99,859.73</div></div>
-      <div class="counter"><div class="label" data-en="Max drawdown (realized)" data-fr="Perte max (réalisée)">Max drawdown (realized)</div><div class="value">-$60.31</div></div>
-      <div class="counter"><div class="label" data-en="Days running" data-fr="Jours en fonction">Days running</div><div class="value">54</div></div>
+      <div class="counter"><div class="label" data-en="Closed trades" data-fr="Trades clôturés">Closed trades</div><div class="value">4</div></div>
+      <div class="counter"><div class="label" data-en="Wins · losses" data-fr="Gains · pertes">Wins · losses</div><div class="value">2 · 2</div></div>
+      <div class="counter"><div class="label" data-en="Net realized P/L" data-fr="P/L réalisé net">Net realized P/L</div><div class="value">-$196.63</div></div>
+      <div class="counter"><div class="label" data-en="Equity (metrics)" data-fr="Capitaux propres (script)">Equity (metrics)</div><div class="value">$100,010.05</div></div>
+      <div class="counter"><div class="label" data-en="Forex NAV (broker)" data-fr="Capitaux devises (courtier)">Forex NAV (broker)</div><div class="value">$99,865.90</div></div>
+      <div class="counter"><div class="label" data-en="Max drawdown (realized)" data-fr="Perte max (réalisée)">Max drawdown (realized)</div><div class="value">-$142.18</div></div>
+      <div class="counter"><div class="label" data-en="Days running" data-fr="Jours en fonction">Days running</div><div class="value">61</div></div>
     </div>
-    <p class="muted" data-en="Counters as of Dec 6, 2026. Realized P/L covers closed trades only (KO +$0.74, USD_CAD -$11.59, per the fill database cross-checked against the broker statement). The metrics equity figure and the broker's forex NAV differ by $214.67; the divergence is open, disclosed below, and under investigation."
-       data-fr="Compteurs au 6 déc. 2026. Le P/L réalisé couvre les trades clôturés seulement (KO +0,74 $, USD_CAD -11,59 $, base de transactions vérifiée contre le relevé du courtier). Les capitaux propres du script et ceux du compte devises diffèrent de 214,67 $ ; l'écart est ouvert, détaillé ci-dessous, et en cours d'examen.">
-      Counters as of Dec 6, 2026. Realized P/L covers closed trades only (KO +$0.74, USD_CAD -$11.59, per the fill database cross-checked against the broker statement). The metrics equity figure and the broker's forex NAV differ by $214.67; the divergence is open, disclosed below, and under investigation.</p>
+    <p class="muted" data-en="Counters as of Dec 13, 2026. Realized P/L covers closed trades only (AMZN -$60.31, V +$16.71, KO +$0.74, USD_CAD -$11.59, TSLA -$142.18; net -$196.63, per the fill database cross-checked against broker statements). The metrics equity figure and the broker's forex NAV differ by $144.15, down from $214.67 last week; the divergence is open, disclosed below, and under investigation."
+       data-fr="Compteurs au 13 déc. 2026. Le P/L réalisé couvre les trades clôturés seulement (AMZN -60,31 $, V +16,71 $, KO +0,74 $, USD_CAD -11,59 $, TSLA -142,18 $ ; net -196,63 $, base de transactions vérifiée contre les relevés du courtier). Les capitaux propres du script et ceux du compte devises diffèrent de 144,15 $, contre 214,67 $ la semaine dernière ; l'écart est ouvert, détaillé ci-dessous, et en cours d'examen.">
+      Counters as of Dec 13, 2026. Realized P/L covers closed trades only (AMZN -$60.31, V +$16.71, KO +$0.74, USD_CAD -$11.59, TSLA -$142.18; net -$196.63, per the fill database cross-checked against broker statements). The metrics equity figure and the broker's forex NAV differ by $144.15, down from $214.67 last week; the divergence is open, disclosed below, and under investigation.</p>
 
     <h2 class="section" data-en="Closed trades" data-fr="Trades clôturés">Closed trades</h2>
     <!-- WEEKLY: append one row per closed trade, straight from the database. Never from memory. -->
@@ -125,21 +125,30 @@
           <td>1.41839</td>
           <td class="neg">-$11.59</td>
         </tr>
+        <tr>
+          <td>TSLA</td>
+          <td>Nov 30</td>
+          <td>Dec 8</td>
+          <td>2.405 sh</td>
+          <td>$415.74</td>
+          <td>$356.62</td>
+          <td class="neg">-$142.18</td>
+        </tr>
       </tbody>
     </table>
-    <p class="muted" data-en="KO: entered on a 20-day breakout, held six weeks, exited on the 10-day low signal. A small win, executed entirely by the rules. USD_CAD: the stack bought eleven times in November (see incident log) and was trimmed to 1,000 units on Nov 16. The exit fill was recorded at price 0.0 (see incident log, Dec 4); the true exit of 1.41839 and the realized loss of -$11.59 come from the broker statement. The entry price shown is the Nov 16 fill at 1.42998, implied by the broker's realized P/L."
-       data-fr="KO : entrée sur cassure des 20 jours, tenue six semaines, sortie sur le signal des 10 jours. Petit gain, exécuté entièrement par les règles. USD_CAD : empilement de onze achats en novembre (voir journal des incidents), ramené à 1 000 unités le 16 nov. La sortie a été enregistrée au prix 0,0 (voir journal des incidents, 4 déc.) ; le vrai prix de sortie, 1,41839, et la perte réalisée de -11,59 $ viennent du relevé du courtier. Le prix d'entrée affiché est celui du 16 nov. à 1,42998, déduit du P/L réalisé du courtier.">
-      KO: entered on a 20-day breakout, held six weeks, exited on the 10-day low signal. A small win, executed entirely by the rules. USD_CAD: the stack bought eleven times in November (see incident log) and was trimmed to 1,000 units on Nov 16. The exit fill was recorded at price 0.0 (see incident log, Dec 4); the true exit of 1.41839 and the realized loss of -$11.59 come from the broker statement. The entry price shown is the Nov 16 fill at 1.42998, implied by the broker's realized P/L.</p>
+    <p class="muted" data-en="TSLA: entered on a 20-day breakout, held nine days, exited when price crossed below the 10-day low. The lab's largest single loss, executed entirely by the rules. USD_CAD: exit recorded at price 0.0 in the fill database (see incident log, Dec 4); the true exit of 1.41839 and realized loss come from the broker statement. AMZN: textbook whipsaw loss. V and KO: small wins, taken by the rules through the entire November incident and beyond."
+       data-fr="TSLA : entrée sur cassure des 20 jours, tenue neuf jours, sortie sous le plus bas des 10 jours. La plus grosse perte unitaire du labo, exécutée entièrement par les règles. USD_CAD : sortie enregistrée au prix 0,0 dans la base (voir journal des incidents, 4 déc.) ; le vrai prix de sortie, 1,41839, et la perte réalisée viennent du relevé du courtier. AMZN : faux signal exemplaire. V et KO : petits gains, pris par les règles à travers tout l'incident de novembre et au-delà.">
+      TSLA: entered on a 20-day breakout, held nine days, exited when price crossed below the 10-day low. The lab's largest single loss, executed entirely by the rules. USD_CAD: exit recorded at price 0.0 in the fill database (see incident log, Dec 4); the true exit of 1.41839 and realized loss come from the broker statement. AMZN: textbook whipsaw loss. V and KO: small wins, taken by the rules through the entire November incident and beyond.</p>
 
     <h2 class="section" data-en="Open positions" data-fr="Positions ouvertes">Open positions</h2>
-    <p data-en="As of Dec 6, 2026, the forex book holds one position at intended size: USD_JPY, 1,000 units, open since November 11. Confirmed by the scan log, the broker's margin figure, and the broker's daily financing entries. Note: the metrics script reported zero open positions on Dec 6; that counter is wrong (see incident log, Dec 6)."
-       data-fr="Au 6 déc. 2026, le volet devises détient une position à la taille prévue : USD_JPY, 1 000 unités, ouverte depuis le 11 novembre. Confirmée par le journal des robots, la marge du courtier et ses écritures de financement quotidiennes. Note : le script de mesures a rapporté zéro position ouverte le 6 déc. ; ce compteur est faux (voir journal des incidents, 6 déc.).">
-      As of Dec 6, 2026, the forex book holds one position at intended size: USD_JPY, 1,000 units, open since November 11. Confirmed by the scan log, the broker's margin figure, and the broker's daily financing entries. Note: the metrics script reported zero open positions on Dec 6; that counter is wrong (see incident log, Dec 6).</p>
+    <p data-en="As of Dec 13, 2026, the forex book holds two positions at intended size: USD_JPY, 1,000 units, open since November 11, and USD_CAD, 1,000 units, re-entered December 10 after the December 4 stop-out (entry 1.43892). The stock paper book holds one position: PLTR, 5.352 shares, opened December 8 on a 20-day breakout. Confirmed by the scan log and broker records. Note: the metrics script reported zero open positions on Dec 13; that counter is wrong (see incident log, Dec 6)."
+       data-fr="Au 13 déc. 2026, le volet devises détient deux positions à la taille prévue : USD_JPY, 1 000 unités, ouverte depuis le 11 novembre, et USD_CAD, 1 000 unités, réouverte le 10 décembre après la sortie du 4 déc. (entrée à 1,43892). Le volet actions détient une position : PLTR, 5,352 actions, ouverte le 8 décembre sur cassure des 20 jours. Confirmé par le journal des robots et les relevés du courtier. Note : le script de mesures a rapporté zéro position ouverte le 13 déc. ; ce compteur est faux (voir journal des incidents, 6 déc.).">
+      As of Dec 13, 2026, the forex book holds two positions at intended size: USD_JPY, 1,000 units, open since November 11, and USD_CAD, 1,000 units, re-entered December 10 after the December 4 stop-out (entry 1.43892). The stock paper book holds one position: PLTR, 5.352 shares, opened December 8 on a 20-day breakout. Confirmed by the scan log and broker records. Note: the metrics script reported zero open positions on Dec 13; that counter is wrong (see incident log, Dec 6).</p>
 
     <h2 class="section" data-en="Divergence (open)" data-fr="Écart (ouvert)">Divergence (open)</h2>
     <div class="amendment">
-      <div class="when">DEC 6 · equity sources disagree</div>
-      <p>The weekly metrics script reported equity of $100,074.40. The broker's practice account shows NAV of $99,859.73. Gap: $214.67. Working hypothesis, unverified: the script aggregates the stock paper book together with the forex practice book, while the broker number covers forex only and includes USD_JPY's floating unrealized gain. The metrics script also reported zero open positions on Dec 6, which is wrong per the scan log and broker records. Both numbers stay published until the definitions are reconciled and the script's counters are fixed. Neither number gets quietly favored.</p>
+      <div class="when">DEC 13 · equity sources disagree, narrowing</div>
+      <p>The weekly metrics script reported equity of $100,010.05. The broker's practice account shows NAV of $99,865.90. Gap: $144.15, down from $214.67 a week earlier. Working hypothesis, unverified: the script aggregates the stock paper book together with the forex practice book, while the broker number covers forex only and floats with the open positions' unrealized P/L. The week-over-week narrowing is consistent with that hypothesis. Consistent is not confirmed. Both numbers stay published until the definitions are reconciled and the script's counters are fixed. Neither number gets quietly favored.</p>
     </div>
 
     <h2 class="section" data-en="Incident log" data-fr="Journal des incidents">Incident log</h2>
@@ -178,12 +187,12 @@
     </div>
 
     <div class="incident">
-      <div class="when">DEC 6 · counter drift</div>
-      <p>The weekly metrics script reported zero open positions on Dec 6 while USD_JPY was open at 1,000 units, confirmed by the scan log and the broker's margin and financing records. The counter reads unreliable, same script family that previously counted fills from a healthy table while the trades table sat empty. Fix routed to the bot queue. Until then, open-position truth comes from the scan log and the broker, not the counter.</p>
+      <div class="when">DEC 6 · counter drift (ongoing)</div>
+      <p>The weekly metrics script reported zero open positions on Dec 6 while USD_JPY was open at 1,000 units, confirmed by the scan log and the broker's margin and financing records. The counter read zero again on Dec 13 while two forex positions were open. Formally broken. Fix routed to the bot queue. Until then, open-position truth comes from the scan log and the broker, not the counter.</p>
     </div>
 
-    <p class="muted" data-en="Full write-up of this week: the journal, Dec 6."
-       data-fr="Billet complet de la semaine : le journal, 6 déc.">Full write-up of this week: the journal, Dec 6.</p>
+    <p class="muted" data-en="Full write-up of this week: the journal, Dec 13."
+       data-fr="Billet complet de la semaine : le journal, 13 déc.">Full write-up of this week: the journal, Dec 13.</p>
 
     <h2 class="section" data-en="Methodology" data-fr="Méthode">Methodology</h2>
     <p class="muted" data-en="All entries and exits are generated by static Turtle-style trend-following rules: enter on a 20-day high breakout, exit when price crosses below the 10-day low. The operator does not intervene in entries or exits. Where manual action was unavoidable, it appears above, in the incident log. Position size is about $1,000 per position, maximum three per market, on paper and practice accounts only. One ruleset, three venues: stocks, forex, and crypto. Every closed trade above is auditable against three independent sources: the fill database, the logs, and the broker statements."
