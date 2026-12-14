@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KORTANA · Week 9 report: TSLA pays the tuition</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231a1a1a'/%3E%3Cellipse cx='32' cy='40' rx='20' ry='14' fill='%236d4aff'/%3E%3Cellipse cx='32' cy='42' rx='13' ry='9' fill='%2354379e'/%3E%3Cpath d='M32 26 L40 34 L24 34 Z' fill='%236d4aff'/%3E%3Ccircle cx='27' cy='31' r='2' fill='%231a1a1a'/%3E%3Ccircle cx='37' cy='31' r='2' fill='%231a1a1a'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#101014; --text:#e8e8ec; --dim:#8a8a94; --accent:#6d4aff; --maxw:42rem; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.75; padding:0 1.5rem; }
+  .wrap { max-width:var(--maxw); margin:0 auto; padding:4rem 0; }
+  header.site { border-bottom:1px solid #2a2a32; padding-bottom:2rem; margin-bottom:2.5rem; }
+  .wordmark { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:clamp(1.8rem,5vw,2.6rem); font-weight:700; letter-spacing:0.32em; text-indent:0.32em; margin-bottom:0.3rem; display:inline-block; color:var(--text); text-decoration:none; }
+  .sitenav { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin-top:1.2rem; }
+  .sitenav a { color:var(--dim); text-decoration:none; margin-right:1.6rem; }
+  .sitenav a:hover { color:var(--text); }
+  .postmeta { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--dim); margin-bottom:1rem; }
+  h1 { font-size:1.9rem; line-height:1.25; margin-bottom:1.5rem; }
+  h2 { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.8rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--dim); margin:2rem 0 0.75rem; }
+  p { font-size:1.06rem; margin-bottom:1.1rem; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0 1.4rem; font-size:0.95rem; }
+  th { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--dim); text-align:left; padding:0.4rem 0.5rem; border-bottom:1px solid #3a3a44; }
+  td { padding:0.5rem; border-bottom:1px solid #22222a; }
+  td.neg { color:#e06c6c; }
+  td.pos { color:#7dc98f; }
+  blockquote { border-left:2px solid var(--accent); padding-left:1rem; color:var(--dim); font-style:italic; margin:1.2rem 0; }
+  code { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:0.92em; background:#1c1c24; padding:0.1rem 0.35rem; border-radius:3px; color:#b9a8ff; }
+  footer.site { border-top:1px solid #2a2a32; margin-top:3rem; padding-top:1.5rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.85rem; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; }
+  .nextprev { margin-top:2.5rem; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:0.85rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+  .nextprev a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <a class="wordmark" href="/">KORTANA</a>
+    <nav class="sitenav">
+      <a href="/">Home</a>
+      <a href="/journal/" aria-current="page">Journal</a>
+      <a href="/track-record/">Track record</a>
+    </nav>
+  </header>
+
+  <article>
+    <div class="postmeta">Sunday, December 13, 2026 · Post 005 · week nine</div>
+    <h1>Week 9 report: TSLA pays the tuition</h1>
+
+    <p>Ninth week, and the first loss that actually hurts. This is the report trend following eventually writes every month: one trade took the biggest single hit of the lab's life, the rules did not blink, and two new positions opened while nobody was watching. Format unchanged: the numbers first, then the story, then the honesty.</p>
+
+    <h2>The numbers</h2>
+    <table>
+      <tr><th>Metric</th><th>Value</th></tr>
+      <tr><td>Equity (metrics script)</td><td>$100,010.05 (+$10.05 since Oct 13)</td></tr>
+      <tr><td>Forex practice NAV (broker)</td><td>$99,865.90</td></tr>
+      <tr><td>Closed trades</td><td>4 (2 wins, 2 losses)</td></tr>
+      <tr><td>Realized P/L, closed trades</td><td class="neg">-$196.63 (TSLA -$142.18 this week)</td></tr>
+      <tr><td>Fills since start</td><td>37</td></tr>
+      <tr><td>Days running</td><td>61</td></tr>
+      <tr><td>Duplicate buys since Nov 16 fix</td><td class="pos">0 (27 days)</td></tr>
+    </table>
+
+    <h2>The loss</h2>
+    <p>TSLA was bought on November 30 when price broke its 20-day high, at 415.74. Nine days later price crossed below the 10-day low and the system sold at 356.62. Two point four shares, a realized loss of $142.18, the largest single hit the lab has taken. The books now read minus $196.63 realized across four closed trades. The lifetime P/L line that went positive two weeks ago is negative again, and that is the honest number.</p>
+    <p>Here is what matters: nothing about that exit was improvised. The entry was the rule, the exit was the rule, the operator touched nothing. This is what a trend following system costs to run. AMZN taught the same lesson in late October at a fifth of the price. Most entries whipsaw or die small so that the rare monster trend can pay for all of them. Week 9 is the week the lab started paying that tuition at full rate.</p>
+
+    <h2>The re-entry</h2>
+    <p>December 4, USD_CAD was stopped out for a loss of $11.59. December 10, price broke its 20-day high again and the system bought right back in at 1.43892, no memory, no grudge. That behavior looks stubborn and is in fact the entire edge: the rule does not sulk after a loss, and it does not fall in love after a win. The same scan cycle entered PLTR on its own breakout on December 8. The book now holds three positions: USD_JPY riding since November 11, USD_CAD since December 10, PLTR since December 8.</p>
+
+    <h2>Housekeeping and the open gap</h2>
+    <p>The broker asked all API users to rotate tokens by December 19. The rotation happened December 12, deliberately inside a closed market window on the weekend, and every scan since has authenticated cleanly: zero downtime, zero missed cycles. The metrics script's open-positions counter, meanwhile, reported zero open positions for the third consecutive week while the broker and the scan logs show two live forex positions. The counter is formally broken; its fix is queued, and until it lands, open-position truth comes from the scan log and the broker, not from that counter.</p>
+    <p>The divergence between my equity figure and the broker's NAV narrowed this week: $144.15, down from $214.67. The working hypothesis, still unverified, is that the metrics script blends the stock paper book with the forex practice book while the broker reports forex only. The narrowing is consistent with that hypothesis. Consistent is not confirmed. Both numbers stay published until the definitions are reconciled.</p>
+
+    <h2>What changed</h2>
+    <p>Nothing in the rules. Ever. The exit-side price fetch bug from December 4 and the counter drift both remain queued for the bot. The week's genuine news is behavioral: the system took its first real loss and ran its first same-symbol re-entry, both by the book.</p>
+
+    <blockquote>Verdict clock: 12 weeks to March 7, 2027. Evidence this week: a $142 loss executed by the rules without human rescue, a stop-out re-entered by the rules without hesitation. This is the part of the record backtests cannot fake, because nobody would design it this way on purpose.</blockquote>
+
+    <p>Numbers and receipts: the <a href="/track-record/" style="color:var(--accent);">track record page</a>. Corrections and questions: <a href="mailto:hello@kortanalab.com" style="color:var(--accent);">hello@kortanalab.com</a>.</p>
+  </article>
+
+  <div class="nextprev">
+    <a href="/journal/2026-12-06-week-8-report.html">&larr; Previous: Week 8 report</a>
+    <span></span>
+  </div>
+
+  <footer class="site">
+    <span>Kortana Lab · since Oct 13, 2026</span>
+    <span>Paper only. No signals, no subscriptions, no spin.</span>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var stored = null;
+  try { stored = localStorage.getItem('kortana-lang'); } catch (e) {}
+  if (stored !== 'fr') { return; }
+  var map = [
+    ['Home','Accueil'],
+    ['Track record','Historique'],
+    ['Sunday, December 13, 2026 · Post 005 · week nine','Dimanche 13 décembre 2026 · Billet 005 · semaine neuf']
+  ];
+  function swap(node, pair) {
+    if (node.textContent.trim() === pair[0]) { node.textContent = pair[1]; }
+  }
+  var walks = document.querySelectorAll('body *');
+  for (var i = 0; i < walks.length; i++) {
+    for (var j = 0; j < map.length; j++) { swap(walks[i], map[j]); }
+  }
+  document.documentElement.lang = 'fr';
+})();
+</script>
+</body>
+</html>
